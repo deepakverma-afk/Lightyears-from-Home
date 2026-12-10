@@ -27,6 +27,15 @@ public class SpaceMovement : MonoBehaviour
     {
         controls.Disable();
     }
+    void OnCollisionEnter(Collision collision)
+    {
+        CollisionProperties properties =
+        collision.gameObject.GetComponent<CollisionProperties>();
+    if (properties != null)
+    {
+        Debug.Log("Hit: " + properties.objectName);
+    }
+    }
     void FixedUpdate()
 {
     if (Keyboard.current.vKey.isPressed)
