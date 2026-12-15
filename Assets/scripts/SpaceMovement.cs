@@ -60,7 +60,7 @@ public class SpaceMovement : MonoBehaviour
 
             if (impactSpeed >= properties.impactThreshold)
             {
-                Debug.Log("SIGNIFICANT IMPACT!");
+                Debug.Log("IMPACT!");
                 collisionWarning.SetActive(true);
                 if (warningCoroutine != null)
                 {
