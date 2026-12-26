@@ -1,20 +1,37 @@
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class MainMenuManager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] private CanvasGroup fadeGroup;
+    [SerializeField] private float fadeDuration = 1.5f;
+
     public void PlayGame()
     {
-        Debug.Log("Start pressed");
-        SceneManager.LoadScene("Physics_test");
+        Debug.Log("Start Exploring button pressed!");
+        StartCoroutine(FadeAndLoad());
+    }
+
+    IEnumerator FadeAndLoad()
+    {
+        float elapsed = 0f;
+
+        while (elapsed < fadeDuration)
+        {
+            elapsed += Time.unscaledDeltaTime;
+            fadeGroup.alpha = elapsed / fadeDuration;
+            yield return null;
+        }
+
+        fadeGroup.alpha = 1f;
+        SceneManager.LoadScene("Loading");
     }
 
     public void QuitGame()
     {
-        Debug.Log("Quit pressed!");
+        Debug.Log("Quit button pressed!");
         Application.Quit();
     }
-
 }

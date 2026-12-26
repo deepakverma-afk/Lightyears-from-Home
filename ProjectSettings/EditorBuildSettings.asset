@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 90180ea6b16e64e4e99553697ceb57fa
   - enabled: 1
+    path: Assets/Scenes/Loading.unity
+    guid: f8dd012586a97ed4eacfd9febc0ac609
+  - enabled: 1
     path: Assets/Scenes/physics_test.unity
     guid: e8d5d8add2f2a15479d1be0a77a5c654
   m_configObjects:
