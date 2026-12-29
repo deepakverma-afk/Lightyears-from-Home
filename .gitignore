@@ -12,3 +12,4 @@
 *.slnx
 .vs/
 /Assets/game assets/Real Stars Skybox/
+# Excluded because GitHub does not allow individual files larger than 100 MB
