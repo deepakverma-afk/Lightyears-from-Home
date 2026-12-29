@@ -36,7 +36,7 @@ The idea is to let players explore space, move around in zero gravity and intera
 - C#
 
 ## Running the project
-
+[Note for Reviewer](Note_for_reviewer.md)
 1. Clone the repository:
 
    ```bash
