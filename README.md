@@ -10,7 +10,7 @@ A space exploration game ive been working on in unity
 
 ## About
 
-LFH is a small space exploration project im making on my own using Unity 6.3 LTS
+LFH is a small space exploration project im making on my own using Unity 6.3 LTS.
 The idea is to let players explore space, move around in zero gravity and interact with different objects and spacecraft.
 
 ## What's in the game
