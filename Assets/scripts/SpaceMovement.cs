@@ -107,6 +107,13 @@ public class SpaceMovement : MonoBehaviour
 
     void Update()
     {
+        if (controls.Player.Quit.WasPressedThisFrame())
+        {
+            Application.Quit();
+            #if UNITY_EDITOR
+            UnityEditor.EditorApplication.isPlaying = false;
+            #endif
+        }
         moveInput = controls.Player.Move.ReadValue<Vector2>();
         verticalInput = controls.Player.Vertical.ReadValue<float>();
 

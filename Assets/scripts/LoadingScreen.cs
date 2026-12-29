@@ -1,4 +1,4 @@
-
+// fade screen n stuff
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
@@ -14,7 +14,7 @@ public class LoadingScreen : MonoBehaviour
         DontDestroyOnLoad(gameObject);
         DontDestroyOnLoad(fadeGroup.transform.root.gameObject);
 
-        // start completely black
+        // fade start completely black 
         fadeGroup.alpha = 1f;
 
         StartCoroutine(LoadGame());

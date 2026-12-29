@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using System.Collections;
 
@@ -33,7 +32,7 @@ public class BoundaryController : MonoBehaviour
         float distance = offset.magnitude;
 
         bool approachingBoundary = distance >= warningDistance;
-
+        // warning flash here
         if (approachingBoundary)
         {
             if (warningFlashCoroutine == null)
