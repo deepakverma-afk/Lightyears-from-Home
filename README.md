@@ -49,6 +49,11 @@ The idea is to let players explore space, move around in zero gravity and intera
 
 ## Development and AI Disclosure-
 AI tools were used for code troubleshooting. The game design, development and final implementation are my own.
+## Screenshots
+
+![Gameplay](screenshots/gameplay.png)
+
+![Space Station](screenshots/spacestation.png)
 
 I'm making this as a solo project under deeStudios.
 https://deestudios.itch.io/
