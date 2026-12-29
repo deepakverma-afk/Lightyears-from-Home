@@ -47,7 +47,8 @@ The idea is to let players explore space, move around in zero gravity and intera
 3. Click **Add project from disk** and select the cloned folder.
 4. Open the project in Unity 6.3 LTS.
 
-## Development
+## Development and AI Disclosure-
+AI tools were used for code troubleshooting. The game design, development and final implementation are my own.
 
 I'm making this as a solo project under deeStudios.
 https://deestudios.itch.io/
