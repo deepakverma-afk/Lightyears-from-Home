@@ -13,4 +13,3 @@ public class Links : MonoBehaviour
         Application.OpenURL("https://discord.gg/3FWZ8bGYf7");
     }
 }
-
