@@ -11,5 +11,6 @@
 *.sln
 *.slnx
 .vs/
+# Excluded because GitHub does not allow individual files larger than 50 MB
 /Assets/game assets/Real Stars Skybox/
-# Excluded because GitHub does not allow individual files larger than 100 MB
+/Assets/game assets/Flooded_Grounds/
