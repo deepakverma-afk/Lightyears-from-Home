@@ -1610,7 +1610,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: LIGHTYEARS FROM HOME
+  m_text: Lightyears From Home
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: accc527246f304144812b26ad029abfc, type: 2}
   m_sharedMaterial: {fileID: 3804337527820933525, guid: accc527246f304144812b26ad029abfc, type: 2}
