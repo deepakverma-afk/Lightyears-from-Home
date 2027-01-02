@@ -3,6 +3,8 @@ using System.Collections;
 
 public class ForestMenuManager : MonoBehaviour
 {
+    [Header("Intro Audio")]
+    [SerializeField] private AudioSource introAudio;
     [Header("Menu")]
     [SerializeField] private CanvasGroup menuPanel;
     [SerializeField] private float fadeDuration = 2f;
@@ -32,6 +34,7 @@ public class ForestMenuManager : MonoBehaviour
         if (explorationStarted) return;
 
         explorationStarted = true;
+        introAudio.Play();
         StartCoroutine(BeginExploration());
     }
 
